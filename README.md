@@ -3,7 +3,7 @@
 Aplikasi ini dibuat untuk memenuhi Tugas Mandiri 4 mata kuliah Analisis Desain Algoritma Pemrograman (ADA). Sistem ini mendemonstrasikan algoritma **Brute Force** untuk memecahkan password numerik berdasarkan kombinasi format tanggal lahir (DDMMYYYY).
 
 <div align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1K1E728rwegKIdZ6WcEFgBcN3QeNcmVqt" alt="Brute Force Animation" width="600"/>
+  <img src="https://drive.google.com/uc?export=view&id=1z3j7PMmnljf-4vuft-p7nfW4mKnruzS2" alt="Brute Force Animation" width="600"/>
 </div>
 
 ## 👥 IDENTITAS
